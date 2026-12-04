@@ -4,8 +4,8 @@
 # Header for typegen-generated typekits
 #
 <% if typekit.standalone? %>
+cmake_minimum_required(VERSION 3.10)
 project("<%= typekit.name %>-typekit")
-cmake_minimum_required(VERSION 2.6)
 
 SET (CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/config")
 
