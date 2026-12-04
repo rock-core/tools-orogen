@@ -9,7 +9,7 @@ require "rake/testtask"
 task :setup do
     require "typelib"
     require "orogen"
-rescue ScriptErrors => e
+rescue ScriptError => e
     warn <<~MESSAGE
         cannot load oroGen
         - did you install Typelib\'s Ruby bindings and update the RUBYLIB environment
